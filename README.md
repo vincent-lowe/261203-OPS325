@@ -3,7 +3,8 @@ OPS325 - Cloudhub 2.0 Classroom Reference - 261203 - PST
 Vincent Lowe
 vlowe@salesforce.com
 
--------------------------------------------------------------------------------------------------------------------
+# For Today's Class
+
 Trailhead Academy:						https://trailheadacademy.salesforce.com/my-learning
 
 OrgClaim endpoint:                  https://prodedu.my.site.com/OrgClaim/
@@ -14,7 +15,6 @@ Cloudhub login:                     https://use.cloudshare.com/Class/gqzf6
 
 Cloudshare phrase:                  Bruce the Hilarious Platypus
 
--------------------------------------------------------------------------------------------------------------------
 Survey Link:								https://www.research.net/r/trailheadacademy
 
 Survey ID:		                     TASM-2223658
