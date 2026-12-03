@@ -70,15 +70,12 @@ https://anypoint.mulesoft.com
 https://anypoint.mulesoft.com/exchange/?view=grid&type=app
 
 ## Parameters
-|Parameter name|Type|Required?|
+|Title|Artist|Notes|
 |---|---|---|
-|destination | query | yes|  
+|Street Beater | Quincy Jones | theme from the TV show Sanford and Son|
+|Smooth Criminal|Luca Stricagnoli|Instrumental cover of Michael Jackson song|
+|Here We Go Again|Ray Charles with Norah Jones|from the album Genius Loves Company|
 
-### Sample HTTP request
-
-```
-http://<<App url>>/flights/prices?destination=SFO
-```
 
 
 
