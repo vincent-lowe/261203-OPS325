@@ -75,6 +75,8 @@ https://anypoint.mulesoft.com/exchange/?view=grid&type=app
 |Street Beater | Quincy Jones | theme from the TV show Sanford and Son|
 |Smooth Criminal|Luca Stricagnoli|Instrumental cover of Michael Jackson song|
 |Here We Go Again|Ray Charles with Norah Jones|from the album Genius Loves Company|
+|Sixteen Tons|Geoff Castellucci|all voices on the track are Geoff|
+|Have You Ever Seen the Rain|Willie Nelson (feat. Paula Nelson)||
 
 
 
