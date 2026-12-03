@@ -1,4 +1,4 @@
-OPS325 - Cloudhub 2.0 Classroom Reference - YYMMDD - TZ
+OPS325 - Cloudhub 2.0 Classroom Reference - 261203 - PST
 
 Vincent Lowe
 vlowe@salesforce.com
@@ -7,14 +7,11 @@ vlowe@salesforce.com
 Trailhead Academy:						https://trailheadacademy.salesforce.com/my-learning
 
 -------------------------------------------------------------------------------------------------------------------
-Survey Link:									https://www.research.net/r/trailheadacademy
+Survey Link:								https://www.research.net/r/trailheadacademy
 
-Survey ID:		
+Survey ID:		                     TASM-2223658
 
 -------------------------------------------------------------------------------------------------------------------
-Zoom Link: < Zoom Link >
-
-Meeting ID: < Meeting ID >
 
 Class System Setup (pre-class): 
 https://trailhead.salesforce.com/help?article=Computer-Setup-Guide-for-MuleSoft-Expert-Led-Classes#OPS325
@@ -52,7 +49,6 @@ Status:
 https://status.mulesoft.com 
    
 ------------------------------------------------------------------------------
-Java VM: https://docs.mulesoft.com/general/java-support
 
 MuleSoft Pricing & Support: https://www.mulesoft.com/anypoint-pricing
 
