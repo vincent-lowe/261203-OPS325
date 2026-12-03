@@ -6,6 +6,14 @@ vlowe@salesforce.com
 -------------------------------------------------------------------------------------------------------------------
 Trailhead Academy:						https://trailheadacademy.salesforce.com/my-learning
 
+OrgClaim endpoint:                  https://prodedu.my.site.com/OrgClaim/
+
+orgClaim code:                      apoc21203
+
+Cloudhub login:                     https://use.cloudshare.com/Class/gqzf6
+
+Cloudshare phrase:                  Bruce the Hilarious Platypus
+
 -------------------------------------------------------------------------------------------------------------------
 Survey Link:								https://www.research.net/r/trailheadacademy
 
